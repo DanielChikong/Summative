@@ -1,0 +1,33 @@
+# robots.txt for Nexus Innovations
+# Generated: November 30, 2025
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Crawl-delay: 2
+
+Sitemap: https://nexusinnovations.com/sitemap.xml
+
+# Google-specific directives
+User-agent: Googlebot
+Allow: /
+Disallow: /search/
+Disallow: /private/
+
+# Bing-specific directives
+User-agent: bingbot
+Allow: /
+Disallow: /search/
+
+# Social media crawlers
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# Image crawlers
+User-agent: Googlebot-Image
+Allow: /
